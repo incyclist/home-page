@@ -45,7 +45,7 @@
         <h1>Indoor cycling questions, answered.</h1>
       </div>
     </section>
-    <section class="page-intro"><div class="wrap"><p class="eyebrow">Find your answer</p><h2>Get back to riding.</h2><p>Practical answers about setup, routes, videos, integrations and platform messages. Use the quick links below to jump directly to a topic.</p><nav class="faq-index" aria-label="FAQ topics"><a href="#first-ride">Your first ride ↗</a><a href="#compatibility">Trainer compatibility ↗</a><a href="#routes-and-workouts">Routes &amp; workouts ↗</a><a href="#street-view-simulate">Your own Maps API key ↗</a><a href="#linux">Linux setup ↗</a><a href="#own-video">Make your own video ↗</a><a href="#where-to-get-videos">Find ride videos ↗</a><a href="#route-server">Share your routes ↗</a><a href="#strava">Strava upload ↗</a><a href="#windows-smartscreen">Windows warning ↗</a><a href="#mac-keychain">Mac keychain ↗</a></nav></div></section>
+    <section class="page-intro"><div class="wrap"><p class="eyebrow">Find your answer</p><h2>Get back to riding.</h2><p>Practical answers about setup, routes, videos, integrations and platform messages. Use the quick links below to jump directly to a topic.</p><nav class="faq-index" aria-label="FAQ topics"><a href="#first-ride">Your first ride ↗</a><a href="#compatibility">Trainer compatibility ↗</a><a href="#routes-and-workouts">Routes &amp; workouts ↗</a><a href="#street-view-simulate">Your own Maps API key ↗</a><a href="#linux">Linux setup ↗</a><a href="#linux-update-stuck">Linux stuck on updating ↗</a><a href="#own-video">Make your own video ↗</a><a href="#where-to-get-videos">Find ride videos ↗</a><a href="#route-server">Share your routes ↗</a><a href="#strava">Strava upload ↗</a><a href="#windows-smartscreen">Windows warning ↗</a><a href="#mac-keychain">Mac keychain ↗</a></nav></div></section>
     <section>
       <div class="wrap faq">
 
@@ -98,6 +98,28 @@
             several Linux flavours &#8212;
             <a href="https://cycling.vangestel.online/indoor/faq/incyclist-on-linux/index.html"
               target="_blank" rel="noopener">check here for more details</a>.</p>
+        </article>
+
+        <article class="faq-item" id="linux-update-stuck">
+          <h2>Why does Incyclist on Linux stay on &#8220;updating ...&#8221; and never start?</h2>
+          <p>This happens when the automatic update cannot replace your AppImage, because your
+            user is not allowed to change the folder it is in. A typical example is
+            <code>/opt/incyclist</code>. Affected versions then keep waiting instead of starting,
+            and the &#8220;Install Later&#8221; button does not respond.</p>
+          <p>To get riding again, install the latest version by hand:</p>
+          <ol>
+            <li>Close Incyclist.</li>
+            <li><a href="../download/#linux">Download the latest AppImage</a>.</li>
+            <li>Move it to a folder inside your home folder, for example
+              <code>Applications</code>.</li>
+            <li>Make the file executable (in most file managers: Properties &#8594; allow
+              executing the file as a program).</li>
+            <li>Start this new file. If you have a menu entry or desktop shortcut, point it to the
+              new file.</li>
+          </ol>
+          <p>Your settings, routes and activities are stored separately from the AppImage, so they
+            are kept. Leave the AppImage in a folder that belongs to you, so that future updates
+            can replace it.</p>
         </article>
 
         <article class="faq-item" id="own-video">
