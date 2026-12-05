@@ -1,0 +1,21 @@
+{
+  "name": "Incyclist",
+  "short_name": "Incyclist",
+  "description": "Free open-source indoor cycling app for smart trainers. Ride real-world videos, GPX routes and structured workouts on desktop and mobile.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#101b16",
+  "theme_color": "#101b16",
+  "icons": [
+    {
+      "src": "/content/uploads/2020/04/cropped-incyclist-icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/content/uploads/2020/04/cropped-incyclist-icon-270x270.png",
+      "sizes": "270x270",
+      "type": "image/png"
+    }
+  ]
+}

@@ -2,24 +2,31 @@
 <html lang="en">
 
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="referrer" content="no-referrer" />
-  <meta name="robots" content="max-image-preview:large" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#101b16">
   <meta name="description"
     content="Ride real-world videos, GPX routes and structured workouts with Incyclist, the free open-source indoor cycling app for smart trainers on desktop and mobile.">
   <link rel="canonical" href="https://incyclist.com/">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
   <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="content/uploads/2020/04/cropped-incyclist-icon-32x32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="content/uploads/2020/04/cropped-incyclist-icon-192x192.png">
   <link rel="apple-touch-icon" href="content/uploads/2020/04/cropped-incyclist-icon-180x180.png">
+  <link rel="manifest" href="site.webmanifest">
   <title>Incyclist | Free Indoor Cycling App for GPX Routes &amp; Workouts</title>
 
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="Incyclist">
   <meta property="og:url" content="https://incyclist.com/">
   <meta property="og:title" content="Incyclist | Free Indoor Cycling App for GPX Routes &amp; Workouts">
   <meta property="og:description"
     content="Ride real-world videos, GPX routes and structured workouts with Incyclist, the free open-source indoor cycling app for smart trainers.">
   <meta property="og:image" content="https://incyclist.com/assets/og-incyclist.jpg">
+  <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="A real world video ride in Incyclist, with live data and route map">
@@ -28,70 +35,165 @@
   <meta name="twitter:description"
     content="Ride real-world videos, GPX routes and structured workouts with Incyclist, the free open-source indoor cycling app for smart trainers.">
   <meta name="twitter:image" content="https://incyclist.com/assets/og-incyclist.jpg">
+  <meta name="twitter:image:alt" content="A real world video ride in Incyclist, with live data and route map">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Incyclist",
-    "url": "https://incyclist.com/",
-    "applicationCategory": "SportsApplication",
-    "applicationSubCategory": "Indoor cycling",
-    "description": "A free open-source indoor cycling app for smart trainers. Ride real-world videos and GPX routes, or follow structured workouts on desktop and mobile.",
-    "operatingSystem": "Windows 10, Windows 11, macOS 11+, Linux, Android 7.0+, iOS 15.5+",
-    "image": "https://incyclist.com/assets/og-incyclist.jpg",
-    "screenshot": [
-      "https://incyclist.com/content/uploads/2024/11/menglonnais.jpg",
-      "https://incyclist.com/content/uploads/2024/11/workout.jpg",
-      "https://incyclist.com/assets/screenshots/mobile-ride-tablet-1400.jpg"
-    ],
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "EUR",
-      "availability": "https://schema.org/InStock"
-    },
-    "downloadUrl": "https://incyclist.com/download/",
-    "featureList": [
-      "Ride real world videos (RLV) in EPM, Tacx PGMF and KWT formats",
-      "Ride any GPX route in Street View, Satellite View or Map View",
-      "Free ride anywhere in the world on desktop",
-      "Structured workouts, with a built-in library, Zwift ZWO import and intervals.icu sync",
-      "See other riders on the same route in real time",
-      "Race against your own previous rides",
-      "Virtual shifting"
-    ],
-    "sameAs": [
-      "https://play.google.com/store/apps/details?id=com.incyclist.app",
-      "https://apps.apple.com/app/incyclist/id6761335538",
-      "https://github.com/incyclist",
-      "https://bsky.app/profile/incyclist.bsky.social"
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://incyclist.com/#organization",
+        "name": "Incyclist",
+        "url": "https://incyclist.com/",
+        "email": "info@incyclist.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://incyclist.com/content/uploads/2020/04/cropped-incyclist-icon-192x192.png",
+          "width": 192,
+          "height": 192
+        },
+        "founder": {
+          "@type": "Person",
+          "name": "Guido Doumen",
+          "url": "https://incyclist.com/about/"
+        },
+        "sameAs": [
+          "https://play.google.com/store/apps/details?id=com.incyclist.app",
+          "https://apps.apple.com/app/incyclist/id6761335538",
+          "https://github.com/incyclist",
+          "https://bsky.app/profile/incyclist.bsky.social",
+          "https://www.reddit.com/r/Incyclist/",
+          "https://www.strava.com/clubs/1029407"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://incyclist.com/#website",
+        "name": "Incyclist",
+        "alternateName": "incyclist.com",
+        "url": "https://incyclist.com/",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://incyclist.com/#organization" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://incyclist.com/#software",
+        "name": "Incyclist",
+        "url": "https://incyclist.com/",
+        "applicationCategory": "SportsApplication",
+        "applicationSubCategory": "Indoor cycling",
+        "isAccessibleForFree": true,
+        "description": "A free open-source indoor cycling app for smart trainers. Ride real-world videos and GPX routes, or follow structured workouts on desktop and mobile.",
+        "keywords": "free indoor cycling app, open source indoor cycling, GPX indoor cycling, real life cycling videos, RLV, smart trainer app, ANT+ FTMS Bluetooth trainer, Zwift alternative",
+        "operatingSystem": "Windows 10, Windows 11, macOS 11+, Linux, Android 7.0+, iOS 15.5+",
+        "author": { "@id": "https://incyclist.com/#organization" },
+        "publisher": { "@id": "https://incyclist.com/#organization" },
+        "image": "https://incyclist.com/assets/og-incyclist.jpg",
+        "screenshot": [
+          "https://incyclist.com/content/uploads/2024/11/menglonnais.jpg",
+          "https://incyclist.com/content/uploads/2024/11/workout.jpg",
+          "https://incyclist.com/assets/screenshots/mobile-ride-tablet-1400.jpg"
+        ],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock"
+        },
+        "downloadUrl": "https://incyclist.com/download/",
+        "installUrl": "https://incyclist.com/download/",
+        "featureList": [
+          "Ride real world videos (RLV) in EPM, Tacx PGMF and KWT formats",
+          "Ride any GPX route in Street View, Satellite View or Map View",
+          "Free ride anywhere in the world on desktop",
+          "Structured workouts, with a built-in library, Zwift ZWO import and intervals.icu sync",
+          "See other riders on the same route in real time",
+          "Race against your own previous rides",
+          "Virtual shifting",
+          "Bluetooth FTMS, ANT+ FE-C and Direct Connect (WiFi) trainer support"
+        ],
+        "sameAs": [
+          "https://play.google.com/store/apps/details?id=com.incyclist.app",
+          "https://apps.apple.com/app/incyclist/id6761335538",
+          "https://github.com/incyclist",
+          "https://bsky.app/profile/incyclist.bsky.social"
+        ]
+      }
     ]
   }
   </script>
 
-  <link rel="stylesheet" href="assets/home.css">
-<link rel="stylesheet" href="assets/site.css?v=20260927-hover">
+  <style>
+    :root{--green:#8dc100;--orange:#dd9933;--ink:#16231b;--ink-soft:#4a574e;--muted:#536057;--cream:#f2f3ed;--line:#dbe1d8;--dark:#101b16;--link:#4b6b00;--link-hover:#8f560e;--maxw:1160px}
+    *,*::before,*::after{box-sizing:border-box}
+    html,body{margin:0;padding:0;overflow-x:hidden}
+    body{font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6;display:flex;flex-direction:column;min-height:100vh}
+    img{max-width:100%;height:auto}
+    .ic-skip{position:absolute;left:-9999px;top:0;z-index:100;background:var(--green);color:#111;padding:12px 18px;text-decoration:none;font-weight:700}
+    .ic-header{position:relative;z-index:40;background:var(--dark);color:#fff;padding:0 max(24px,calc((100vw - var(--maxw))/2));min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+    .ic-brand{display:flex;align-items:center;gap:8px;text-decoration:none;background:#fff;border-radius:3px;padding:4px 10px;white-space:nowrap}
+    .ic-brand img{display:block;width:150px;height:auto;object-fit:contain}
+    .ic-nav{display:flex;align-items:center;margin-left:auto;gap:25px}
+    .ic-nav a{text-decoration:none;color:#d8e0d8;font-weight:500;font-size:14px;white-space:nowrap}
+    .ic-nav a.active{color:var(--green)}
+    .ic-nav .nav-download{border:1px solid var(--orange);border-radius:4px;padding:10px 16px;color:#fff}
+    .ic-nav-toggle,.ic-burger{display:none}
+    main{flex:1 0 auto;padding:0;display:block;width:100%}
+    .wrap{max-width:var(--maxw);width:100%;margin:0 auto}
+    .eyebrow{color:#965d15;text-transform:uppercase;letter-spacing:.17em;font-size:.76rem;font-weight:800;margin:0 0 12px}
+    .eyebrow::before{content:"";display:inline-block;width:22px;height:1px;background:var(--orange);vertical-align:middle;margin-right:10px}
+    .btn{display:inline-block;border-radius:4px;background:var(--orange);color:#211709;padding:13px 22px;font-weight:800;text-decoration:none}
+    .btn.ghost{background:transparent;color:#fff;border:1px solid #b7c1b5}
+    .btn-row{display:flex;gap:14px;flex-wrap:wrap}
+    .hero{position:relative;overflow:hidden;min-height:680px;display:flex;align-items:center;padding:100px 24px;color:#fff;background:#07120d}
+    .hero-image,.hero::before{position:absolute;inset:0;width:100%;height:100%}
+    .hero-image img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+    .hero::before{content:"";z-index:1;background:linear-gradient(90deg,#07120dea 0%,#07120dd9 38%,#07120d33 100%)}
+    .hero .wrap{position:relative;z-index:2;max-width:var(--maxw);text-align:left}
+    .hero .eyebrow{color:var(--orange)}
+    .hero h1{font-family:Arial,Helvetica,sans-serif;max-width:780px;font-size:clamp(3.5rem,8vw,7.5rem);letter-spacing:-.065em;line-height:.98;margin:0 0 18px;color:#fff}
+    .hero p.sub{margin:0 0 30px;max-width:600px;font-size:1.25rem;color:rgba(255,255,255,.9)}
+    .quick-download{margin-top:30px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+    .quick-download span{color:#b8c8b7;font-size:.84rem;font-weight:700;margin-right:6px}
+    .quick-download a{color:#fff;text-decoration:none;border-bottom:1px solid #879485;padding:6px 2px;font-size:.86rem}
+    @media(max-width:900px){.ic-header{padding:12px 24px;flex-wrap:wrap}.ic-brand img{width:120px}.ic-burger{display:block;position:relative;width:44px;height:44px;border-radius:50%;background:var(--orange);cursor:pointer;flex:0 0 44px}.ic-burger span{position:absolute;left:12px;width:20px;height:2px;background:#fff;border-radius:2px}.ic-burger span:nth-child(1){top:16px}.ic-burger span:nth-child(2){top:21px}.ic-burger span:nth-child(3){top:26px}.ic-nav-toggle{display:block;position:absolute;top:14px;right:24px;width:44px;height:44px;margin:0;opacity:0;cursor:pointer;z-index:2}.ic-nav{display:none;order:3;width:100%;flex-direction:column;align-items:flex-start;gap:0;border-top:1px solid rgba(255,255,255,.12);margin-top:10px;margin-left:0}}
+    @media(max-width:650px){.hero{min-height:650px;padding:90px 20px 60px}.hero::before{background:linear-gradient(90deg,#07120df0,#07120db0)}.hero h1{font-size:clamp(3.1rem,15vw,5rem)}.hero p.sub{font-size:1.05rem}}
+  </style>
+  <link rel="preload" href="assets/site.css?v=20261205" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="assets/site.css?v=20261205"></noscript>
 </head>
 
 <body>
   <a class="ic-skip" href="#main">Skip to content</a>
   <header class="ic-header" id="top">
-    <a class="ic-brand" href="./" aria-label="Incyclist home"><img src="content/uploads/2020/04/cropped-f855ee7c-b381-40a6-ab04-df48c7626f75_200x200.png" width="200" height="66" alt="Incyclist"></a>
+    <a class="ic-brand" href="./" aria-label="Incyclist home">
+      <picture>
+        <source type="image/webp" srcset="content/uploads/2020/04/incyclist-logo-200.webp">
+        <img src="content/uploads/2020/04/cropped-f855ee7c-b381-40a6-ab04-df48c7626f75_200x200.png" width="200" height="66" alt="Incyclist">
+      </picture>
+    </a>
     <input class="ic-nav-toggle" type="checkbox" id="ic-nav-toggle" aria-label="Open menu">
     <span class="ic-burger" aria-hidden="true"><span></span><span></span><span></span></span>
-    <nav class="ic-nav" aria-label="Main navigation"><a href="./" class="active" aria-current="page">Home</a><a href="#features">Features</a><a href="about/">About</a><a href="faq/">FAQ</a><a href="privacy/">Privacy</a><a href="download/" class="nav-download">Download</a></nav>
+    <nav class="ic-nav" aria-label="Primary"><a href="./" class="active" aria-current="page">Home</a><a href="#features">Features</a><a href="about/">About</a><a href="faq/">FAQ</a><a href="privacy/">Privacy</a><a href="download/" class="nav-download">Download</a></nav>
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
 
     <!-- ================= HERO ================= -->
     <section class="hero">
       <picture class="hero-image">
-        <source media="(max-width: 1200px)" srcset="assets/hero-san-boldo-1200.jpg">
-        <img src="assets/hero-san-boldo-1920.jpg" width="1920" height="1275"
+        <source type="image/avif"
+          srcset="assets/hero-san-boldo-640.avif 640w, assets/hero-san-boldo-800.avif 800w, assets/hero-san-boldo-1200.avif 1200w, assets/hero-san-boldo-1440.avif 1440w, assets/hero-san-boldo-1920.avif 1920w"
+          sizes="100vw">
+        <source type="image/webp"
+          srcset="assets/hero-san-boldo-640.webp 640w, assets/hero-san-boldo-800.webp 800w, assets/hero-san-boldo-1200.webp 1200w, assets/hero-san-boldo-1440.webp 1440w, assets/hero-san-boldo-1920.webp 1920w"
+          sizes="100vw">
+        <img src="assets/hero-san-boldo-1200.jpg"
+          srcset="assets/hero-san-boldo-1200.jpg 1200w, assets/hero-san-boldo-1920.jpg 1920w"
+          sizes="100vw" width="1920" height="1275"
           alt="A cyclist riding a winding mountain road near the San Boldo Pass in Italy"
-          fetchpriority="high" decoding="async">
+          fetchpriority="high">
       </picture>
       <div class="wrap">
         <p class="eyebrow">Free, open source indoor cycling app</p>
@@ -121,30 +223,54 @@
 
         <div class="mobile-shots">
           <figure>
-            <img src="assets/screenshots/mobile-ride-tablet-1400.jpg"
-              alt="A workout ridden on a tablet, with live data, route map and elevation profile"
-              width="1400" height="1050" loading="lazy" decoding="async"
-              sizes="(max-width: 760px) 100vw, (max-width: 980px) 55vw, 600px"
-              srcset="assets/screenshots/mobile-ride-tablet-700.jpg 700w, assets/screenshots/mobile-ride-tablet-1400.jpg 1400w">
+            <picture>
+              <source type="image/avif"
+                srcset="assets/screenshots/mobile-ride-tablet-700.avif 700w, assets/screenshots/mobile-ride-tablet-960.avif 960w, assets/screenshots/mobile-ride-tablet-1400.avif 1400w"
+                sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 980px) 52vw, 620px">
+              <source type="image/webp"
+                srcset="assets/screenshots/mobile-ride-tablet-700.webp 700w, assets/screenshots/mobile-ride-tablet-960.webp 960w, assets/screenshots/mobile-ride-tablet-1400.webp 1400w"
+                sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 980px) 52vw, 620px">
+              <img src="assets/screenshots/mobile-ride-tablet-1400.jpg"
+                alt="A workout ridden on a tablet, with live data, route map and elevation profile"
+                width="1400" height="1050" loading="lazy" decoding="async"
+                sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 980px) 52vw, 620px"
+                srcset="assets/screenshots/mobile-ride-tablet-700.jpg 700w, assets/screenshots/mobile-ride-tablet-1400.jpg 1400w">
+            </picture>
             <figcaption>A structured workout on a tablet, with live data and route map</figcaption>
           </figure>
           <div class="mobile-stack">
-          <figure>
-            <img src="assets/screenshots/mobile-ride-phone-1400.jpg"
-              alt="A ride on a phone, with live data across the top and the elevation profile below"
-              width="1400" height="647" loading="lazy" decoding="async"
-              sizes="(max-width: 760px) 100vw, (max-width: 980px) 45vw, 460px"
-              srcset="assets/screenshots/mobile-ride-phone-700.jpg 700w, assets/screenshots/mobile-ride-phone-1400.jpg 1400w">
-            <figcaption>A GPX route ridden on a phone</figcaption>
-          </figure>
-          <figure>
-            <img src="assets/screenshots/mobile-workouts-1400.jpg"
-              alt="The workout library on a phone, filtered by duration"
-              width="1400" height="647" loading="lazy" decoding="async"
-              sizes="(max-width: 760px) 100vw, (max-width: 980px) 45vw, 460px"
-              srcset="assets/screenshots/mobile-workouts-700.jpg 700w, assets/screenshots/mobile-workouts-1400.jpg 1400w">
-            <figcaption>The built-in workout library, filtered by duration</figcaption>
-          </figure>
+            <figure>
+              <picture>
+                <source type="image/avif"
+                  srcset="assets/screenshots/mobile-ride-phone-700.avif 700w, assets/screenshots/mobile-ride-phone-960.avif 960w, assets/screenshots/mobile-ride-phone-1400.avif 1400w"
+                  sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 980px) 44vw, 500px">
+                <source type="image/webp"
+                  srcset="assets/screenshots/mobile-ride-phone-700.webp 700w, assets/screenshots/mobile-ride-phone-960.webp 960w, assets/screenshots/mobile-ride-phone-1400.webp 1400w"
+                  sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 980px) 44vw, 500px">
+                <img src="assets/screenshots/mobile-ride-phone-1400.jpg"
+                  alt="A ride on a phone, with live data across the top and the elevation profile below"
+                  width="1400" height="647" loading="lazy" decoding="async"
+                  sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 980px) 44vw, 500px"
+                  srcset="assets/screenshots/mobile-ride-phone-700.jpg 700w, assets/screenshots/mobile-ride-phone-1400.jpg 1400w">
+              </picture>
+              <figcaption>A GPX route ridden on a phone</figcaption>
+            </figure>
+            <figure>
+              <picture>
+                <source type="image/avif"
+                  srcset="assets/screenshots/mobile-workouts-700.avif 700w, assets/screenshots/mobile-workouts-960.avif 960w, assets/screenshots/mobile-workouts-1400.avif 1400w"
+                  sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 980px) 44vw, 500px">
+                <source type="image/webp"
+                  srcset="assets/screenshots/mobile-workouts-700.webp 700w, assets/screenshots/mobile-workouts-960.webp 960w, assets/screenshots/mobile-workouts-1400.webp 1400w"
+                  sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 980px) 44vw, 500px">
+                <img src="assets/screenshots/mobile-workouts-1400.jpg"
+                  alt="The workout library on a phone, filtered by duration"
+                  width="1400" height="647" loading="lazy" decoding="async"
+                  sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 980px) 44vw, 500px"
+                  srcset="assets/screenshots/mobile-workouts-700.jpg 700w, assets/screenshots/mobile-workouts-1400.jpg 1400w">
+              </picture>
+              <figcaption>The built-in workout library, filtered by duration</figcaption>
+            </figure>
           </div>
         </div>
 
@@ -160,11 +286,14 @@
         <div class="store-badges">
           <a class="google-play" href="https://play.google.com/store/apps/details?id=com.incyclist.app"
             target="_blank" rel="noopener" aria-label="Get it on Google Play">
-            <img src="assets/badges/google-play-badge.png" alt="Get it on Google Play">
+            <picture>
+              <source type="image/webp" srcset="assets/badges/google-play-badge.webp">
+              <img src="assets/badges/google-play-badge.png" width="160" height="62" loading="lazy" decoding="async" alt="Get it on Google Play">
+            </picture>
           </a>
           <a class="app-store" href="https://apps.apple.com/app/incyclist/id6761335538" target="_blank"
             rel="noopener" aria-label="Download on the App Store">
-            <img src="assets/badges/app-store-badge.svg" alt="Download on the App Store">
+            <img src="assets/badges/app-store-badge.svg" width="126" height="42" loading="lazy" decoding="async" alt="Download on the App Store">
           </a>
         </div>
       </div>
@@ -322,34 +451,66 @@
 
         <div class="shot-grid">
           <figure class="shot">
-            <img src="content/uploads/2024/11/menglonnais.jpg" alt="Riding a real world video in the Vercors, France"
-              width="1920" height="1052" loading="lazy" decoding="async"
-              sizes="(max-width: 760px) 100vw, 560px"
-              srcset="content/uploads/2024/11/menglonnais-768x421.jpg 768w, content/uploads/2024/11/menglonnais-1024x561.jpg 1024w, content/uploads/2024/11/menglonnais-1536x842.jpg 1536w, content/uploads/2024/11/menglonnais.jpg 1920w">
+            <picture>
+              <source type="image/avif"
+                srcset="content/uploads/2024/11/menglonnais-768.avif 768w, content/uploads/2024/11/menglonnais-1024.avif 1024w, content/uploads/2024/11/menglonnais-1536.avif 1536w"
+                sizes="(max-width: 760px) calc(100vw - 40px), 560px">
+              <source type="image/webp"
+                srcset="content/uploads/2024/11/menglonnais-768.webp 768w, content/uploads/2024/11/menglonnais-1024.webp 1024w, content/uploads/2024/11/menglonnais-1536.webp 1536w"
+                sizes="(max-width: 760px) calc(100vw - 40px), 560px">
+              <img src="content/uploads/2024/11/menglonnais.jpg" alt="Riding a real world video in the Vercors, France"
+                width="1920" height="1052" loading="lazy" decoding="async"
+                sizes="(max-width: 760px) calc(100vw - 40px), 560px"
+                srcset="content/uploads/2024/11/menglonnais-768x421.jpg 768w, content/uploads/2024/11/menglonnais-1024x561.jpg 1024w, content/uploads/2024/11/menglonnais-1536x842.jpg 1536w, content/uploads/2024/11/menglonnais.jpg 1920w">
+            </picture>
             <figcaption>Real world video with live map, elevation profile and live data</figcaption>
           </figure>
 
           <figure class="shot">
-            <img src="content/uploads/2024/11/cptcoook.jpg" alt="Captain Cook Highway near Cairns, Australia"
-              width="1920" height="1080" loading="lazy" decoding="async"
-              sizes="(max-width: 760px) 100vw, 560px"
-              srcset="content/uploads/2024/11/cptcoook-768x432.jpg 768w, content/uploads/2024/11/cptcoook-1024x576.jpg 1024w, content/uploads/2024/11/cptcoook-1536x864.jpg 1536w, content/uploads/2024/11/cptcoook.jpg 1920w">
+            <picture>
+              <source type="image/avif"
+                srcset="content/uploads/2024/11/cptcoook-768.avif 768w, content/uploads/2024/11/cptcoook-1024.avif 1024w, content/uploads/2024/11/cptcoook-1536.avif 1536w"
+                sizes="(max-width: 760px) calc(100vw - 40px), 560px">
+              <source type="image/webp"
+                srcset="content/uploads/2024/11/cptcoook-768.webp 768w, content/uploads/2024/11/cptcoook-1024.webp 1024w, content/uploads/2024/11/cptcoook-1536.webp 1536w"
+                sizes="(max-width: 760px) calc(100vw - 40px), 560px">
+              <img src="content/uploads/2024/11/cptcoook.jpg" alt="Captain Cook Highway near Cairns, Australia"
+                width="1920" height="1080" loading="lazy" decoding="async"
+                sizes="(max-width: 760px) calc(100vw - 40px), 560px"
+                srcset="content/uploads/2024/11/cptcoook-768x432.jpg 768w, content/uploads/2024/11/cptcoook-1024x576.jpg 1024w, content/uploads/2024/11/cptcoook-1536x864.jpg 1536w, content/uploads/2024/11/cptcoook.jpg 1920w">
+            </picture>
             <figcaption>A GPX route ridden in Street View — anywhere Street View reaches</figcaption>
           </figure>
 
           <figure class="shot">
-            <img src="content/uploads/2024/11/workout.jpg" alt="Structured workout on top of a Street View ride"
-              width="1920" height="1080" loading="lazy" decoding="async"
-              sizes="(max-width: 760px) 100vw, 560px"
-              srcset="content/uploads/2024/11/workout-768x432.jpg 768w, content/uploads/2024/11/workout-1024x576.jpg 1024w, content/uploads/2024/11/workout-1536x864.jpg 1536w, content/uploads/2024/11/workout.jpg 1920w">
+            <picture>
+              <source type="image/avif"
+                srcset="content/uploads/2024/11/workout-768.avif 768w, content/uploads/2024/11/workout-1024.avif 1024w, content/uploads/2024/11/workout-1536.avif 1536w"
+                sizes="(max-width: 760px) calc(100vw - 40px), 560px">
+              <source type="image/webp"
+                srcset="content/uploads/2024/11/workout-768.webp 768w, content/uploads/2024/11/workout-1024.webp 1024w, content/uploads/2024/11/workout-1536.webp 1536w"
+                sizes="(max-width: 760px) calc(100vw - 40px), 560px">
+              <img src="content/uploads/2024/11/workout.jpg" alt="Structured workout on top of a Street View ride"
+                width="1920" height="1080" loading="lazy" decoding="async"
+                sizes="(max-width: 760px) calc(100vw - 40px), 560px"
+                srcset="content/uploads/2024/11/workout-768x432.jpg 768w, content/uploads/2024/11/workout-1024x576.jpg 1024w, content/uploads/2024/11/workout-1536x864.jpg 1536w, content/uploads/2024/11/workout.jpg 1920w">
+            </picture>
             <figcaption>A structured workout on top of a ride, with step controls and FTP targets</figcaption>
           </figure>
 
           <figure class="shot">
-            <img src="content/uploads/2024/11/cascais.jpg" alt="Long ride along the coast near Cascais, Portugal"
-              width="1920" height="1080" loading="lazy" decoding="async"
-              sizes="(max-width: 760px) 100vw, 560px"
-              srcset="content/uploads/2024/11/cascais-768x432.jpg 768w, content/uploads/2024/11/cascais-1024x576.jpg 1024w, content/uploads/2024/11/cascais-1536x864.jpg 1536w, content/uploads/2024/11/cascais.jpg 1920w">
+            <picture>
+              <source type="image/avif"
+                srcset="content/uploads/2024/11/cascais-768.avif 768w, content/uploads/2024/11/cascais-1024.avif 1024w, content/uploads/2024/11/cascais-1536.avif 1536w"
+                sizes="(max-width: 760px) calc(100vw - 40px), 560px">
+              <source type="image/webp"
+                srcset="content/uploads/2024/11/cascais-768.webp 768w, content/uploads/2024/11/cascais-1024.webp 1024w, content/uploads/2024/11/cascais-1536.webp 1536w"
+                sizes="(max-width: 760px) calc(100vw - 40px), 560px">
+              <img src="content/uploads/2024/11/cascais.jpg" alt="Long ride along the coast near Cascais, Portugal"
+                width="1920" height="1080" loading="lazy" decoding="async"
+                sizes="(max-width: 760px) calc(100vw - 40px), 560px"
+                srcset="content/uploads/2024/11/cascais-768x432.jpg 768w, content/uploads/2024/11/cascais-1024x576.jpg 1024w, content/uploads/2024/11/cascais-1536x864.jpg 1536w, content/uploads/2024/11/cascais.jpg 1920w">
+            </picture>
             <figcaption>Nearly two hours along the Portuguese coast, on a FatMax interval plan</figcaption>
           </figure>
         </div>
@@ -423,7 +584,7 @@
         <p class="lead">There is no subscription, no trial and no paywalled feature. Incyclist is open source. If you enjoy the
           app you are welcome to donate an amount of your choice, but donating buys you nothing extra:
           it is entirely voluntary. Donations pay for the server, app-store fees and code signing.</p>
-        <div class="btn-row" style="justify-content:center"><a class="btn" href="download/">Download Incyclist</a><a class="btn ghost" href="https://www.paypal.com/paypalme/incyclist" target="_blank" rel="noopener">Donate via PayPal</a><a class="btn ghost" href="https://github.com/sponsors/incyclist" target="_blank" rel="noopener">GitHub Sponsors</a></div>
+        <div class="btn-row centered"><a class="btn" href="download/">Download Incyclist</a><a class="btn ghost" href="https://www.paypal.com/paypalme/incyclist" target="_blank" rel="noopener">Donate via PayPal</a><a class="btn ghost" href="https://github.com/sponsors/incyclist" target="_blank" rel="noopener">GitHub Sponsors</a></div>
       </div>
     </section>
 
@@ -433,7 +594,7 @@
     <div class="footer-grid">
       <div><div class="footer-brand">Incyclist</div><p>Real roads, real rides, and the freedom to explore. Free and open source indoor cycling.</p></div>
       <div><h2>Explore</h2><a href="./#features">Features</a><a href="./#mobile">On phone and tablet</a><a href="./#whats-new">What's new</a><a href="./#devices">Getting started</a></div>
-      <div><h2>Get started</h2><a href="download/">All downloads</a><a href="faq/">Help &amp; FAQ</a><a href="assets/Incyclist%20Manual.pdf">User manual (PDF)</a><a href="https://www.paypal.com/paypalme/incyclist" target="_blank" rel="noopener">Donate via PayPal</a><a href="https://github.com/sponsors/incyclist" target="_blank" rel="noopener">GitHub Sponsors</a></div>
+      <div><h2>Get started</h2><a href="download/">All downloads</a><a href="faq/">Help &amp; FAQ</a><a href="maps-api-key/">Google Maps API key guide</a><a href="assets/Incyclist%20Manual.pdf">User manual (PDF)</a><a href="https://www.paypal.com/paypalme/incyclist" target="_blank" rel="noopener">Donate via PayPal</a><a href="https://github.com/sponsors/incyclist" target="_blank" rel="noopener">GitHub Sponsors</a></div>
       <div><h2>Connect</h2><a href="about/">About the maker</a><a href="https://www.reddit.com/r/Incyclist/" target="_blank" rel="noopener">Incyclist on Reddit</a><a href="https://www.strava.com/clubs/1029407" target="_blank" rel="noopener">Strava club</a><a href="https://bsky.app/profile/incyclist.bsky.social" target="_blank" rel="noopener">Bluesky</a><a href="https://github.com/incyclist" target="_blank" rel="noopener">GitHub</a><a href="mailto:info@incyclist.com">Email</a><a href="privacy/">Privacy</a></div>
     </div><div class="footer-bottom"><span>© 2026 Incyclist. Made for the freedom of the ride.</span><a href="#top">Back to top ↑</a></div>
   </footer>

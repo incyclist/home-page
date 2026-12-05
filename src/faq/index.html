@@ -2,44 +2,222 @@
 <html lang="en">
 
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="referrer" content="no-referrer" />
-  <meta name="robots" content="max-image-preview:large" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#101b16">
   <meta name="description" content="Get help with Incyclist indoor cycling: connect a smart trainer, ride GPX routes and workouts, find videos, use Linux, upload to Strava and solve installation prompts.">
   <link rel="canonical" href="https://incyclist.com/faq/">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
   <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../content/uploads/2020/04/cropped-incyclist-icon-32x32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="../content/uploads/2020/04/cropped-incyclist-icon-192x192.png">
   <link rel="apple-touch-icon" href="../content/uploads/2020/04/cropped-incyclist-icon-180x180.png">
-  <title>Indoor cycling FAQ: Setup, trainers, routes &amp; workouts – Incyclist</title>
+  <link rel="manifest" href="../site.webmanifest">
+  <title>Incyclist FAQ – Smart Trainers, GPX Routes, Videos &amp; Linux</title>
 
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="Incyclist">
   <meta property="og:url" content="https://incyclist.com/faq/">
-  <meta property="og:title" content="Indoor cycling FAQ: Setup, trainers, routes &amp; workouts – Incyclist">
+  <meta property="og:title" content="Incyclist FAQ – Smart Trainers, GPX Routes, Videos &amp; Linux">
   <meta property="og:description" content="Answers about your first ride, compatible smart trainers, GPX routes, workouts, videos, Strava and platform setup.">
   <meta property="og:image" content="https://incyclist.com/assets/og-incyclist.jpg">
+  <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A real world video ride in Incyclist, with live data and route map">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Indoor cycling FAQ – Incyclist">
+  <meta name="twitter:title" content="Incyclist FAQ – Smart Trainers, GPX Routes, Videos &amp; Linux">
   <meta name="twitter:description" content="Answers about your first ride, compatible smart trainers, GPX routes, workouts, videos, Strava and platform setup.">
   <meta name="twitter:image" content="https://incyclist.com/assets/og-incyclist.jpg">
+  <meta name="twitter:image:alt" content="A real world video ride in Incyclist, with live data and route map">
 
-  <link rel="stylesheet" href="../assets/faq.css">
-<link rel="stylesheet" href="../assets/site.css?v=20260927-hover">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "FAQPage",
+        "@id": "https://incyclist.com/faq/#faqpage",
+        "url": "https://incyclist.com/faq/",
+        "name": "Incyclist FAQ – Smart Trainers, GPX Routes, Videos & Linux",
+        "isPartOf": { "@id": "https://incyclist.com/#website" },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I start my first indoor ride?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Download Incyclist for Windows, macOS, Linux, Android or iOS, then launch the app and pair your trainer. Choose a real world video, import a GPX route, or pick a place to explore in free ride on desktop. Incyclist is free and open source with no subscription or trial limit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which trainers and sensors can I connect?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Incyclist supports Bluetooth FTMS smart trainers, Wahoo and Tacx FE-C over BLE, power meters and heart rate monitors, plus Direct Connect (WiFi) trainers. Desktop builds also support ANT+ FE-C trainers and sensors with an ANT+ dongle. Zwift Play and Zwift Click controllers and Daum ergo bikes are supported too."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use my own routes and structured workouts?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Import a GPX track or a route from Komoot and ride it in Street View, Satellite View or Map View. You can ride a built-in workout, import a Zwift .zwo file or sync your intervals.icu calendar over a video or route. Free ride is currently available on desktop."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is Street View missing when I use Simulate, and why would I use my own Google Maps API key?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Street View and Satellite View are provided by Google Maps. With Incyclist's default API key, Street View and Satellite View are unavailable in Simulate mode and side views are disabled. Entering your own Google Maps API key in Settings -> Ride unlocks both while staying within Google's free monthly allowance for normal individual use."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I run Incyclist on Linux?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Incyclist ships as an AppImage for x86-64 and ARM64. Download it from the download page, make the file executable and run it as a normal user. Bluetooth trainers, power meters and heart rate monitors work directly, and ANT+ devices require an ANT+ dongle."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does Incyclist on Linux stay on updating and never start?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This happens when automatic update cannot replace your AppImage because your user lacks write permissions in its folder (such as /opt/incyclist). Close Incyclist, download the latest AppImage into a folder inside your home directory, make it executable, and run the new file."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I create my own video?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Record the ride as video and as a GPX track, smooth the GPX, convert the video to a Chromium-supported codec such as H264, and describe the pairing in a small XML file that you import into Incyclist."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I get videos to ride?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Incyclist plays real world videos (RLVs) in EPM, Tacx PGMF and KWT formats from community sites such as cycling.vangestel.online, nielspn.dk, vermail.nl, and commercial providers such as reallifevideo.de and cycle-in-motion.de."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I share my routes with other riders? How do I set up a route server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Host an HTTPS web service that answers ?type=video (and optionally ?type=route) with a JSON list of RouteApiDescription items and /<route id> with RouteApiDetail JSON. Riders add the server URL in Settings -> Routes or Import Routes -> Add a route server."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I automatically upload my activities to Strava?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Open the options dialog during training, select the user section, click Connect to Strava, sign in and grant permissions. Saved activities are then uploaded to Strava automatically."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is Windows warning me about harming my computer when I try to install Incyclist?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Windows SmartScreen often shows warnings for newly released signed installers until download reputation builds up. Incyclist is signed with a valid certificate; click More info and then Run anyway to install."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why do I get the Mac keychain popup for Incyclist Safe Storage?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Incyclist uses Chromium, which checks macOS Keychain for its Safe Storage encryption key. Click Always Allow so the prompt does not appear on every launch; your Mac password is never shared with Incyclist."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://incyclist.com/" },
+          { "@type": "ListItem", "position": 2, "name": "FAQ", "item": "https://incyclist.com/faq/" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root{--green:#8dc100;--orange:#dd9933;--ink:#16231b;--ink-soft:#4a574e;--muted:#536057;--cream:#f2f3ed;--line:#dbe1d8;--dark:#101b16;--link:#4b6b00;--link-hover:#8f560e;--maxw:1160px}
+    *,*::before,*::after{box-sizing:border-box}
+    html,body{margin:0;padding:0;overflow-x:hidden}
+    body{font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6;display:flex;flex-direction:column;min-height:100vh}
+    img{max-width:100%;height:auto}
+    .ic-skip{position:absolute;left:-9999px;top:0;z-index:100;background:var(--green);color:#111;padding:12px 18px;text-decoration:none;font-weight:700}
+    .ic-header{position:relative;z-index:40;background:var(--dark);color:#fff;padding:0 max(24px,calc((100vw - var(--maxw))/2));min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+    .ic-brand{display:flex;align-items:center;gap:8px;text-decoration:none;background:#fff;border-radius:3px;padding:4px 10px;white-space:nowrap}
+    .ic-brand img{display:block;width:150px;height:auto;object-fit:contain}
+    .ic-nav{display:flex;align-items:center;margin-left:auto;gap:25px}
+    .ic-nav a{text-decoration:none;color:#d8e0d8;font-weight:500;font-size:14px;white-space:nowrap}
+    .ic-nav a.active{color:var(--green)}
+    .ic-nav .nav-download{border:1px solid var(--orange);border-radius:4px;padding:10px 16px;color:#fff}
+    .ic-nav-toggle,.ic-burger{display:none}
+    main{flex:1 0 auto;padding:0;display:block;width:100%}
+    .wrap{max-width:var(--maxw);width:100%;margin:0 auto}
+    .eyebrow{color:#965d15;text-transform:uppercase;letter-spacing:.17em;font-size:.76rem;font-weight:800;margin:0 0 12px}
+    .eyebrow::before{content:"";display:inline-block;width:22px;height:1px;background:var(--orange);vertical-align:middle;margin-right:10px}
+    h1,h2{font-family:Arial,Helvetica,sans-serif;letter-spacing:-.045em;line-height:1.08;color:var(--ink)}
+    h2{font-size:clamp(2.2rem,4.8vw,4rem);margin:0 0 20px}
+    .page-banner{position:relative;overflow:hidden;color:#fff;padding:42px 24px;background:#0b1712}
+    .banner-image,.page-banner::before{position:absolute;inset:0;width:100%;height:100%}
+    .banner-image img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+    .page-banner::before{content:"";z-index:1;background:linear-gradient(90deg,#0b1712ed,#0b17128f)}
+    .page-banner .wrap{position:relative;z-index:2;max-width:var(--maxw);text-align:left}
+    .page-banner h1{font-size:clamp(2.5rem,5vw,4.5rem);letter-spacing:-.06em;margin:0;color:#fff}
+    .page-banner .eyebrow{color:var(--orange)}
+    .page-intro{background:var(--cream);padding:40px 24px}
+    .page-intro p{max-width:700px;font-size:1.16rem;color:var(--muted);margin:0}
+    .faq-index{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:30px}
+    .faq-index a{background:#fff;border:1px solid var(--line);padding:14px 16px;text-decoration:none;color:var(--ink);font-weight:700}
+    @media(max-width:900px){.ic-header{padding:12px 24px;flex-wrap:wrap}.ic-brand img{width:120px}.ic-burger{display:block;position:relative;width:44px;height:44px;border-radius:50%;background:var(--orange);cursor:pointer;flex:0 0 44px}.ic-burger span{position:absolute;left:12px;width:20px;height:2px;background:#fff;border-radius:2px}.ic-burger span:nth-child(1){top:16px}.ic-burger span:nth-child(2){top:21px}.ic-burger span:nth-child(3){top:26px}.ic-nav-toggle{display:block;position:absolute;top:14px;right:24px;width:44px;height:44px;margin:0;opacity:0;cursor:pointer;z-index:2}.ic-nav{display:none;order:3;width:100%;flex-direction:column;align-items:flex-start;gap:0;border-top:1px solid rgba(255,255,255,.12);margin-top:10px;margin-left:0}.faq-index{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:650px){.faq-index{grid-template-columns:1fr}.page-banner{padding:36px 20px}.page-banner h1{font-size:2.5rem}}
+  </style>
+  <link rel="preload" href="../assets/site.css?v=20261205" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="../assets/site.css?v=20261205"></noscript>
 </head>
 
 <body>
   <a class="ic-skip" href="#main">Skip to content</a>
   <header class="ic-header" id="top">
-    <a class="ic-brand" href="../" aria-label="Incyclist home"><img src="../content/uploads/2020/04/cropped-f855ee7c-b381-40a6-ab04-df48c7626f75_200x200.png" width="200" height="66" alt="Incyclist"></a>
+    <a class="ic-brand" href="../" aria-label="Incyclist home">
+      <picture>
+        <source type="image/webp" srcset="../content/uploads/2020/04/incyclist-logo-200.webp">
+        <img src="../content/uploads/2020/04/cropped-f855ee7c-b381-40a6-ab04-df48c7626f75_200x200.png" width="200" height="66" alt="Incyclist">
+      </picture>
+    </a>
     <input class="ic-nav-toggle" type="checkbox" id="ic-nav-toggle" aria-label="Open menu">
     <span class="ic-burger" aria-hidden="true"><span></span><span></span><span></span></span>
-    <nav class="ic-nav" aria-label="Main navigation"><a href="../">Home</a><a href="../#features">Features</a><a href="../about/">About</a><a href="../faq/" class="active" aria-current="page">FAQ</a><a href="../privacy/">Privacy</a><a href="../download/" class="nav-download">Download</a></nav>
+    <nav class="ic-nav" aria-label="Primary"><a href="../">Home</a><a href="../#features">Features</a><a href="../about/">About</a><a href="../faq/" class="active" aria-current="page">FAQ</a><a href="../privacy/">Privacy</a><a href="../download/" class="nav-download">Download</a></nav>
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
     <section class="page-banner">
+      <picture class="banner-image" aria-hidden="true">
+        <source type="image/avif"
+          srcset="../assets/banner-san-boldo-800.avif 800w, ../assets/banner-san-boldo-1200.avif 1200w, ../assets/banner-san-boldo-1920.avif 1920w"
+          sizes="100vw">
+        <source type="image/webp"
+          srcset="../assets/banner-san-boldo-800.webp 800w, ../assets/banner-san-boldo-1200.webp 1200w, ../assets/banner-san-boldo-1920.webp 1920w"
+          sizes="100vw">
+        <img src="../assets/banner-san-boldo-1200.jpg" width="1200" height="262" alt="" fetchpriority="high">
+      </picture>
       <div class="wrap">
         <p class="eyebrow">Got questions?</p>
         <h1>Indoor cycling questions, answered.</h1>
@@ -150,7 +328,7 @@
                 rel="noopener">cycling.vangestel.online</a> &#8212; videos by Fred van Gestel</li>
             <li><a href="https://nielspn.dk/index.php/indoor-cycling/rlv-oversigt" target="_blank"
                 rel="noopener">nielspn.dk</a> &#8212; videos by Niels P. Nielsen and others</li>
-            <li><a href="https://www.vermail.nl/RLVs/" target="_blank" 
+            <li><a href="https://www.vermail.nl/RLVs/" target="_blank"
                 rel="noopener">vermail.nl</a> &#8212; videos by Joop Verdoorn</li>
             <li><a href="https://meisterlampe0082.ebeling-hoppe.de/" target="_blank"
                 rel="noopener">meisterlampe0082.ebeling-hoppe.de</a></li>
@@ -230,10 +408,10 @@
           <ul>
             <li>Open the options dialog (click on
               <img class="inline-icon" src="../content/uploads/2020/06/settings.svg" alt="settings"
-                width="12" height="13"> during training)</li>
+                width="12" height="13" loading="lazy"> during training)</li>
             <li>In the options dialog, select the user section
               <img class="inline-icon" src="../content/uploads/2020/06/user.svg" alt="user"
-                width="31" height="29"></li>
+                width="31" height="29" loading="lazy"></li>
             <li>Click on "connect to Strava", login into your Strava account and grant the requested
               permissions</li>
           </ul>
@@ -282,9 +460,13 @@
           <p>When launching the Incyclist App 0.9.10 or later on Mac, the following popup
             appears:</p>
           <figure class="faq-shot">
-            <img src="../content/uploads/2025/01/warning-mac-300x122.jpg"
-              alt="macOS prompt asking for access to the Incyclist Safe Storage keychain key"
-              width="300" height="122" loading="lazy" decoding="async">
+            <picture>
+              <source type="image/avif" srcset="../content/uploads/2025/01/warning-mac-300.avif">
+              <source type="image/webp" srcset="../content/uploads/2025/01/warning-mac-300.webp">
+              <img src="../content/uploads/2025/01/warning-mac-300x122.jpg"
+                alt="macOS prompt asking for access to the Incyclist Safe Storage keychain key"
+                width="300" height="122" loading="lazy" decoding="async">
+            </picture>
           </figure>
 
           <h3>Background</h3>
@@ -315,7 +497,7 @@
     <div class="footer-grid">
       <div><div class="footer-brand">Incyclist</div><p>Real roads, real rides, and the freedom to explore. Free and open source indoor cycling.</p></div>
       <div><h2>Explore</h2><a href="../#features">Features</a><a href="../#mobile">On phone and tablet</a><a href="../#whats-new">What's new</a><a href="../#devices">Getting started</a></div>
-      <div><h2>Get started</h2><a href="../download/">All downloads</a><a href="../faq/">Help &amp; FAQ</a><a href="../assets/Incyclist%20Manual.pdf">User manual (PDF)</a><a href="https://www.paypal.com/paypalme/incyclist" target="_blank" rel="noopener">Donate via PayPal</a><a href="https://github.com/sponsors/incyclist" target="_blank" rel="noopener">GitHub Sponsors</a></div>
+      <div><h2>Get started</h2><a href="../download/">All downloads</a><a href="../faq/">Help &amp; FAQ</a><a href="../maps-api-key/">Google Maps API key guide</a><a href="../assets/Incyclist%20Manual.pdf">User manual (PDF)</a><a href="https://www.paypal.com/paypalme/incyclist" target="_blank" rel="noopener">Donate via PayPal</a><a href="https://github.com/sponsors/incyclist" target="_blank" rel="noopener">GitHub Sponsors</a></div>
       <div><h2>Connect</h2><a href="../about/">About the maker</a><a href="https://www.reddit.com/r/Incyclist/" target="_blank" rel="noopener">Incyclist on Reddit</a><a href="https://www.strava.com/clubs/1029407" target="_blank" rel="noopener">Strava club</a><a href="https://bsky.app/profile/incyclist.bsky.social" target="_blank" rel="noopener">Bluesky</a><a href="https://github.com/incyclist" target="_blank" rel="noopener">GitHub</a><a href="mailto:info@incyclist.com">Email</a><a href="../privacy/">Privacy</a></div>
     </div><div class="footer-bottom"><span>© 2026 Incyclist. Made for the freedom of the ride.</span><a href="#top">Back to top ↑</a></div>
   </footer>
