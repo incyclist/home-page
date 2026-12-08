@@ -57,42 +57,7 @@
   }
   </script>
 
-  <style>
-    :root{--green:#8dc100;--orange:#dd9933;--ink:#16231b;--ink-soft:#4a574e;--muted:#536057;--cream:#f2f3ed;--line:#dbe1d8;--dark:#101b16;--link:#4b6b00;--link-hover:#8f560e;--maxw:1160px}
-    *,*::before,*::after{box-sizing:border-box}
-    html,body{margin:0;padding:0;overflow-x:hidden}
-    body{font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6;display:flex;flex-direction:column;min-height:100vh}
-    img{max-width:100%;height:auto}
-    .ic-skip{position:absolute;left:-9999px;top:0;z-index:100;background:var(--green);color:#111;padding:12px 18px;text-decoration:none;font-weight:700}
-    .ic-header{position:relative;z-index:40;background:var(--dark);color:#fff;padding:0 max(24px,calc((100vw - var(--maxw))/2));min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:28px}
-    .ic-brand{display:flex;align-items:center;gap:8px;text-decoration:none;background:#fff;border-radius:3px;padding:4px 10px;white-space:nowrap}
-    .ic-brand img{display:block;width:150px;height:auto;object-fit:contain}
-    .ic-nav{display:flex;align-items:center;margin-left:auto;gap:25px}
-    .ic-nav a{text-decoration:none;color:#d8e0d8;font-weight:500;font-size:14px;white-space:nowrap}
-    .ic-nav a.active{color:var(--green)}
-    .ic-nav .nav-download{border:1px solid var(--orange);border-radius:4px;padding:10px 16px;color:#fff}
-    .ic-nav-toggle,.ic-burger{display:none}
-    main{flex:1 0 auto;padding:0;display:block;width:100%}
-    .wrap{max-width:var(--maxw);width:100%;margin:0 auto}
-    section{padding:88px 24px}
-    .eyebrow{color:#965d15;text-transform:uppercase;letter-spacing:.17em;font-size:.76rem;font-weight:800;margin:0 0 12px}
-    .eyebrow::before{content:"";display:inline-block;width:22px;height:1px;background:var(--orange);vertical-align:middle;margin-right:10px}
-    h1,h2,h3{font-family:Arial,Helvetica,sans-serif;letter-spacing:-.045em;line-height:1.08;color:var(--ink)}
-    h2{font-size:clamp(2.2rem,4.8vw,4rem);margin:0 0 20px}
-    .page-banner{position:relative;overflow:hidden;color:#fff;padding:42px 24px;background:#0b1712}
-    .banner-image,.page-banner::before{position:absolute;inset:0;width:100%;height:100%}
-    .banner-image img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
-    .page-banner::before{content:"";z-index:1;background:linear-gradient(90deg,#0b1712ed,#0b17128f)}
-    .page-banner .wrap{position:relative;z-index:2;max-width:var(--maxw);text-align:left}
-    .page-banner h1{font-size:clamp(2.5rem,5vw,4.5rem);letter-spacing:-.06em;margin:0;color:#fff}
-    .page-banner .eyebrow{color:var(--orange)}
-    .text-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:80px}
-    .text-layout p{font-size:1.05rem;line-height:1.75;margin:0 0 16px;color:var(--ink-soft)}
-    @media(max-width:900px){.ic-header{padding:12px 24px;flex-wrap:wrap}.ic-brand img{width:120px}.ic-burger{display:block;position:relative;width:44px;height:44px;border-radius:50%;background:var(--orange);cursor:pointer;flex:0 0 44px}.ic-burger span{position:absolute;left:12px;width:20px;height:2px;background:#fff;border-radius:2px}.ic-burger span:nth-child(1){top:16px}.ic-burger span:nth-child(2){top:21px}.ic-burger span:nth-child(3){top:26px}.ic-nav-toggle{display:block;position:absolute;top:14px;right:24px;width:44px;height:44px;margin:0;opacity:0;cursor:pointer;z-index:2}.ic-nav{display:none;order:3;width:100%;flex-direction:column;align-items:flex-start;gap:0;border-top:1px solid rgba(255,255,255,.12);margin-top:10px;margin-left:0}.text-layout{grid-template-columns:1fr;gap:40px}}
-    @media(max-width:650px){section{padding:62px 20px}.page-banner{padding:36px 20px}.page-banner h1{font-size:2.5rem}}
-  </style>
-  <link rel="preload" href="../assets/site.css?v=20261205" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link rel="stylesheet" href="../assets/site.css?v=20261205"></noscript>
+  <link rel="stylesheet" href="../assets/site.css?v=20261208">
 </head>
 
 <body>

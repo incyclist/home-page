@@ -136,6 +136,7 @@ li{margin-bottom:8px}
 .text-layout .side-note p:last-child{margin-top:16px;margin-bottom:0}
 .text-layout .side-note p a{display:inline-flex;align-items:center;min-block-size:44px;padding:6px 0}
 .text-layout p{font-size:1.05rem;line-height:1.75}
+.text-layout h3{margin:34px 0 10px}
 .about-shot{margin:36px 0}
 .about-shot img{display:block;width:100%;height:auto;border-radius:3px}
 .about-shot figcaption{margin-top:10px;font-size:.88rem;color:var(--muted)}
